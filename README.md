@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi, I'm Rimi 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F70000&width=435&lines=Hi+there!+I'm+Rimi+👋;Welcome+to+my+GitHub!)](https://git.io/typing-svg)
+
+![Rimi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rimi-dutta&show_icons=true&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=rimi-dutta&theme=tokyonight)
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=rimi-dutta&theme=dracula)
+
 
 <!--
 **rimidutta/rimidutta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
