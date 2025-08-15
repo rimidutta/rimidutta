@@ -1,9 +1,10 @@
 <!-- Intro with Typing Animation -->
 <div align="center">
-  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00C3FF&width=600&lines=Hi+there%2C+I'm+Rimi+Dutta+👋;B.Tech+CSE+%7C+Web+Dev+%7C+DSA+Learner;Passionate+about+Tech%2C+Design+%26+Creativity)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=800&color=36BCF7&background=00000000&center=true&vCenter=true&width=700&height=45&lines=System+Booting...;Loading+Profile%3A+Rimi+Dutta;Status%3A+Full+Stack+Developer+in+Progress;Executing+Command%3A+Build+%7C+Learn+%7C+Inspire;Mission+Loaded%3A+Disrupt+%26+Innovate)](https://git.io/typing-svg)
 
 </div>
+
 
 ---
 
@@ -46,8 +47,7 @@
 
 ---
 
-## 🐍 Fun Visual
-![Snake animation](https://github.com/YOUR_USERNAME/YOUR_USERNAME/blob/output/github-contribution-grid-snake.svg)
 
----
+
+
 
