@@ -1,25 +1,16 @@
 # Hi, I'm Rimi 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F70000&width=435&lines=Hi+there!+I'm+Rimi+👋;Welcome+to+my+GitHub!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&width=520&lines=Web+Dev+%7C+DSA+%7C+CSE+Undergrad;I+build%2C+learn%2C+and+share.)](https://git.io/typing-svg)
 
-![Rimi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rimi-dutta&show_icons=true&theme=tokyonight)
+## 🚀 About Me
+- 🎓 B.Tech CSE, 3rd year
+- 💻 Learning: Web Dev, DSA
+- ✨ Hobbies: Fashion & Handcrafts
 
-![GitHub Streak](https://streak-stats.demolab.com?user=rimi-dutta&theme=tokyonight)
+## 📊 Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rimidutta&show_icons=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rimidutta&layout=compact)
+![Streak](https://streak-stats.demolab.com?user=rimidutta)
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=rimi-dutta&theme=dracula)
-
-
-<!--
-**rimidutta/rimidutta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Connect
+[LinkedIn](https://www.linkedin.com/in/https://www.linkedin.com/in/rimi-dutta-00b138243//)
