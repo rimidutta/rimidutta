@@ -5,7 +5,7 @@
 ## 🚀 About Me
 - 🎓 B.Tech CSE, 3rd year
 - 💻 Learning: Web Dev, DSA
-- ✨ Hobbies: Fashion & Handcrafts
+
 
 ## 📊 Stats
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rimidutta&show_icons=true)
